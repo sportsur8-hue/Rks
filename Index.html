@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO OPTIMIZATION -->
+    <title>RKS 🇮🇳 Deals - Daily Updated Discounts & Offers in India | Best Online Shopping Deals</title>
+    <meta name="description" content="Find today's best discounted deals across electronics, mobiles, fashion, home appliances in India. Real-time price updates with limited time offers. Updated daily.">
+    <meta name="keywords" content="deals India, discount offers India, cheap products online, online shopping deals, mobile offers, electronics discounts, fashion deals, RKS Deals, Indian deals website, best prices online">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="RKS Deals">
+    <meta property="og:title" content="RKS 🇮🇳 Deals - Best Online Shopping Deals in India">
+    <meta property="og:description" content="Daily updated discounts on electronics, mobiles, fashion, home appliances with real-time price tracking.">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://rksdeals.com">
+    
+    <!-- Structured Data for Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "RKS 🇮🇳 Deals",
+      "url": "https://rksdeals.com",
+      "description": "Daily updated shopping deals and discounts in India",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://rksdeals.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+    
+    <style>
+        /* PREMIUM UI STYLES - MOBILE FIRST */
+        :root {
+            --primary: #4f46e5;
+            --secondary: #ff3e6c;
+            --success: #10b981;
+            --dark: #1a1a1a;
+            --light: #f8f9fa;
+            --gray: #666;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --radius: 16px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+        
+        body {
+            background: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            padding-top: 80px; /* For sticky social bar */
+        }
+        
+        /* SOCIAL BAR ADS (Top Fixed) */
+        #social-bar-ad {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            padding: 5px 0;
+        }
+        
+        /* STICKY HEADER */
+        .sticky-header {
+            position: sticky;
+            top: 40px; /* Below social bar */
+            z-index: 999;
+            background: white;
+            box-shadow: var(--shadow);
+            padding: 15px 5%;
+        }
+        
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        @media (min-width: 768px) {
+            .header-container {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+            }
+            body { padding-top: 100px; }
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--dark);
+            text-decoration: none;
+        }
+        
+        .logo-flag { font-size: 32px; }
+        
+        .logo-tagline {
+            font-size: 12px;
+            color: var(--gray);
+            font-weight: 400;
+            margin-left: 5px;
+        }
+        
+        /* NATIVE ADS STYLING */
+        .native-ad-container {
+            margin: 20px auto;
+            max-width: 1200px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            background: white;
+            box-shadow: var(--shadow);
+            min-height: 100px;
+        }
+        
+        /* SEARCH & CATEGORIES */
+        .search-section {
+            display: flex;
+            gap: 10px;
+            width: 100%;
+            max-width: 600px;
+        }
+        
+        .search-bar {
+            flex: 1;
+            padding: 14px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 50px;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+        
+        .search-bar:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+        }
+        
+        .search-btn {
+            padding: 14px 25px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .search-btn:hover {
+            background: #4338ca;
+            transform: translateY(-2px);
+        }
+        
+        .categories-nav {
+            overflow-x: auto;
+            padding: 15px 5%;
+            background: white;
+            margin: 10px 0;
+            scrollbar-width: none;
+        }
+        
+        .categories-nav::-webkit-scrollbar { display: none; }
+        
+        .category-list {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .category-btn {
+            padding: 10px 20px;
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 50px;
+            font-weight: 600;
+            color: var(--gray);
+            cursor: pointer;
+            transition: all 0.3s;
+            white-space: nowrap;
+        }
+        
+        .category-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        
+        /* NOTIFICATION BANNER */
+        .notification-banner {
+            background: linear-gradient(135deg, var(--primary), #7c3aed);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-weight: 500;
+            animation: slideDown 0.5s ease;
+            position: relative;
+        }
+        
+        @keyframes slideDown {
+            from { transform: translateY(-100%); }
+            to { transform: translateY(0); }
+        }
+        
+        /* MAIN CONTENT */
+        main {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin: 40px 0 30px;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+        
+        .section-subtitle {
+            color: var(--gray);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* PRODUCTS GRID */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            }
+        }
+        
+        /* PRODUCT CARD */
+        .product-card {
+            background: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            animation: fadeIn 0.6s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .deal-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--secondary);
+            color: white;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            z-index: 2;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        
+        .product-category-tag {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+        
+        .product-content {
+            padding: 20px;
+        }
+        
+        .product-title {
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            line-height: 1.4;
+            height: 48px;
+            overflow: hidden;
+        }
+        
+        .price-section {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        
+        .original-price {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+        }
+        
+        .deal-price {
+            color: var(--secondary);
+            font-size: 24px;
+            font-weight: 800;
+        }
+        
+        .discount-badge {
+            background: #e9f7ef;
+            color: var(--success);
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+        
+        .price-update-info {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--gray);
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+        
+        .update-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--success);
+            border-radius: 50%;
+            animation: blink 2s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        
+        .countdown-timer {
+            background: #fff8e1;
+            padding: 10px 15px;
+            border-radius: 10px;
+            font-size: 13px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .timer-icon { color: #ff9800; }
+        
+        .view-deal-btn {
+            width: 100%;
+            padding: 16px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .view-deal-btn:hover {
+            background: #4338ca;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+        }
+        
+        .btn-icon {
+            font-size: 18px;
+            transition: transform 0.3s;
+        }
+        
+        .view-deal-btn:hover .btn-icon {
+            transform: translateX(5px);
+        }
+        
+        /* LOADING & INFINITE SCROLL */
+        .loading-container {
+            text-align: center;
+            padding: 40px;
+        }
+        
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid #f0f0f0;
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        /* PRICE UPDATE NOTIFICATION */
+        .price-update-notice {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--success);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
+            z-index: 1001;
+            display: none;
+            animation: slideUp 0.5s ease;
+            max-width: 300px;
+        }
+        
+        @keyframes slideUp {
+            from { transform: translateY(100px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        
+        /* STATS COUNTER */
+        .stats-counter {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        
+        /* FOOTER */
+        footer {
+            background: var(--dark);
+            color: #aaa;
+            padding: 50px 5% 30px;
+            margin-top: 60px;
+        }
+        
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+        
+        .footer-section h3 {
+            color: white;
+            font-size: 18px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            font-size: 14px;
+            color: #777;
+        }
+        
+        .trust-badges {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .trust-badge {
+            background: rgba(255,255,255,0.1);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+        
+        /* AD PLACEMENTS */
+        .ad-section {
+            margin: 30px auto;
+            text-align: center;
+        }
+        
+        .ad-label {
+            font-size: 12px;
+            color: var(--gray);
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <!-- SOCIAL BAR ADS (Top Fixed) -->
+    <div id="social-bar-ad">
+        <script src="https://pl28582640.effectivegatecpm.com/04/43/79/044379aab9bfd640753fde2e4fd03e6e.js"></script>
+    </div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky-header">
+        <div class="header-container">
+            <a href="/" class="logo">
+                <span class="logo-flag">🇮🇳</span>
+                <div>
+                    <div>RKS DEALS</div>
+                    <div class="logo-tagline">India's #1 Deals Discovery</div>
+                </div>
+            </a>
+            
+            <div class="search-section">
+                <input type="text" class="search-bar" placeholder="🔍 Search 5000+ deals (Electronics, Fashion, Mobiles...)" id="searchInput">
+                <button class="search-btn" onclick="searchDeals()">Search</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- NOTIFICATION BANNER -->
+    <div class="notification-banner" id="notificationBanner">
+        🎉 <strong>FLASH SALE!</strong> Prices dropping every 30 seconds • Limited stock available
+        <button onclick="closeNotification()" style="background:none;border:none;color:white;margin-left:20px;cursor:pointer;">✕</button>
+    </div>
+
+    <!-- CATEGORIES NAVIGATION -->
+    <nav class="categories-nav">
+        <div class="category-list">
+            <button class="category-btn active" data-category="all">🔥 All Deals</button>
+            <button class="category-btn" data-category="electronics">📱 Mobiles & Tablets</button>
+            <button class="category-btn" data-category="laptops">💻 Laptops & Computers</button>
+            <button class="category-btn" data-category="fashion">👕 Fashion & Clothing</button>
+            <button class="category-btn" data-category="home">🏠 Home & Kitchen</button>
+            <button class="category-btn" data-category="appliances">🔌 Electronics</button>
+            <button class="category-btn" data-category="beauty">💄 Beauty & Grooming</button>
+            <button class="category-btn" data-category="fitness">💪 Fitness & Sports</button>
+            <button class="category-btn" data-category="trending">⭐ Trending Now</button>
+        </div>
+    </nav>
+
+    <!-- NATIVE BANNER AD 1 -->
+    <div class="ad-section">
+        <div class="ad-label">Advertisement</div>
+        <div class="native-ad-container">
+            <script async="async" data-cfasync="false" src="https://pl28582626.effectivegatecpm.com/3f7ed97c08af7cae104d06473239e93f/invoke.js"></script>
+            <div id="container-3f7ed97c08af7cae104d06473239e93f"></div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <div class="section-header">
+            <h1 class="section-title">Today's Best Deals in India</h1>
+            <p class="section-subtitle">Real-time price tracking • Limited time offers • Updated every minute</p>
+        </div>
+
+        <!-- STATS COUNTER -->
+        <div class="stats-counter">
+            <div class="stat-item">
+                <span class="stat-number" id="dealsCount">1,247</span>
+                <span class="stat-label">Active Deals</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="usersOnline">3.2K</span>
+                <span class="stat-label">Users Online</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="priceDrops">42</span>
+                <span class="stat-label">Price Drops Today</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="savings">₹12.5L</span>
+                <span class="stat-label">Total Savings</span>
+            </div>
+        </div>
+
+        <!-- FEATURED DEALS -->
+        <h2 style="font-size: 1.8rem; margin: 40px 0 20px; color: var(--dark);">🔥 Featured Deals of the Day</h2>
+        
+        <div class="products-grid" id="featuredProducts">
+            <!-- Featured products will be loaded here -->
+        </div>
+
+        <!-- NATIVE BANNER AD 2 -->
+        <div class="ad-section">
+            <div class="ad-label">Sponsored</div>
+            <div class="native-ad-container">
+                <script async="async" data-cfasync="false" src="https://pl28582626.effectivegatecpm.com/3f7ed97c08af7cae104d06473239e93f/invoke.js"></script>
+                <div id="container-3f7ed97c08af7cae104d06473239e93f-2"></div>
+            </div>
+        </div>
+
+        <h2 style="font-size: 1.8rem; margin: 40px 0 20px; color: var(--dark);">📱 Mobile & Electronics</h2>
+        
+        <div class="products-grid" id="electronicsProducts">
+            <!-- Electronics products will be loaded here -->
+        </div>
+
+        <!-- NATIVE BANNER AD 3 -->
+        <div class="ad-section">
+            <div class="ad-label">Recommended For You</div>
+            <div class="native-ad-container">
+                <script async="async" data-cfasync="false" src="https://pl28582626.effectivegatecpm.com/3f7ed97c08af7cae104d06473239e93f/invoke.js"></script>
+                <div id="container-3f7ed97c08af7cae104d06473239e93f-3"></div>
+            </div>
+        </div>
+
+        <!-- INFINITE SCROLL PRODUCTS -->
+        <div class="products-grid" id="allProducts">
+            <!-- All products loaded here -->
+        </div>
+
+        <!-- LOADING SPINNER -->
+        <div class="loading-container" id="loadingSpinner" style="display: none;">
+            <div class="loading-spinner"></div>
+            <p>Loading more exclusive deals for you...</p>
+        </div>
+
+        <!-- END OF RESULTS -->
+        <div id="endResults" style="text-align: center; padding: 40px; display: none;">
+            <h3 style="color: var(--gray); margin-bottom: 10px;">🎉 You've reached the end!</h3>
+            <p style="color: var(--gray);">Check back in 30 minutes for fresh deals. Prices update continuously!</p>
+        </div>
+    </main>
+
+    <!-- PRICE UPDATE NOTIFICATION -->
+    <div class="price-update-notice" id="priceUpdateNotice">
+        <strong>🚀 Price Just Dropped!</strong><br>
+        <span id="updateMessage">Check updated deals below</span>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>RKS 🇮🇳 Deals</h3>
+                <p>India's most trusted deals discovery platform. We track prices across all major online stores to bring you the best discounts.</p>
+                <div class="trust-badges">
+                    <span class="trust-badge">🔒 Safe Browsing</span>
+                    <span class="trust-badge">🔄 Real-time Updates</span>
+                    <span class="trust-badge">⭐ Trusted by 50K+ Users</span>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#featured">Today's Deals</a></li>
+                    <li><a href="#mobile">Mobile Offers</a></li>
+                    <li><a href="#electronics">Electronics</a></li>
+                    <li><a href="#fashion">Fashion</a></li>
+                    <li><a href="#home">Home & Kitchen</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Popular Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#smartphones">Smartphones</a></li>
+                    <li><a href="#laptops">Laptops</a></li>
+                    <li><a href="#tv">Televisions</a></li>
+                    <li><a href="#watches">Smart Watches</a></li>
+                    <li><a href="#headphones">Headphones</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Important Information</h3>
+                <p style="font-size: 13px; line-height: 1.6; margin-bottom: 15px;">
+                    <strong>Note:</strong> We only showcase deals from various online stores. Prices and availability may change on the seller's website. Always verify product details before purchase.
+                </p>
+                <p style="font-size: 13px;">
+                    "Prices may vary on seller website."
+                </p>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            © 2023 RKS 🇮🇳 Deals. All rights reserved. | India's Premier Deals Discovery Platform<br>
+            This website uses ads to provide free service to users.
+        </div>
+    </footer>
+
+    <!-- VANILLA JAVASCRIPT -->
+    <script>
+        // ===============================
+        // 1. PRODUCT DATA & CONFIGURATION
+        // ===============================
+        const products = [
+            // Featured Deals
+            { id: 1, title: "OnePlus Nord CE 3 Lite 5G (8GB/128GB) - Pastel Lime", category: "electronics", originalPrice: 21999, dealPrice: 16999, discount: "23%", rating: 4.5, reviews: 1247, imageColor: "#4CAF50", stock: "Low", featured: true },
+            { id: 2, title: "Noise ColorFit Pro 4 Alpha Smart Watch with 1.78\" AMOLED", category: "electronics", originalPrice: 4999, dealPrice: 2799, discount: "44%", rating: 4.3, reviews: 892, imageColor: "#2196F3", stock: "Medium", featured: true },
+            { id: 3, title: "Samsung Galaxy M34 5G (6GB/128GB) - Waterfall Blue", category: "electronics", originalPrice: 18999, dealPrice: 14999, discount: "21%", rating: 4.4, reviews: 2103, imageColor: "#3F51B5", stock: "High", featured: true },
+            { id: 4, title: "boAt Airdopes 141 Bluetooth Truly Wireless Earbuds", category: "electronics", originalPrice: 1999, dealPrice: 899, discount: "55%", rating: 4.2, reviews: 4501, imageColor: "#9C27B0", stock: "Low", featured: true },
+            
+            // Mobile & Electronics
+            { id: 5, title: "Apple iPhone 14 (128GB) - Midnight | Brand New", category: "electronics", originalPrice: 69900, dealPrice: 61999, discount: "11%", rating: 4.7, reviews: 894, imageColor: "#000000", stock: "Medium", featured: false },
+            { id: 6, title: "Redmi 12 5G (6GB/128GB) - Moonstone Silver", category: "electronics", originalPrice: 14999, dealPrice: 11999, discount: "20%", rating: 4.3, reviews: 1204, imageColor: "#E0E0E0", stock: "High", featured: false },
+            { id: 7, title: "HP Pavilion Gaming Laptop (Ryzen 5/RTX 3050)", category: "laptops", originalPrice: 74999, dealPrice: 64999, discount: "13%", rating: 4.5, reviews: 567, imageColor: "#FF5722", stock: "Low", featured: false },
+            { id: 8, title: "Samsung 108 cm (43 inch) Crystal 4K Ultra HD Smart LED TV", category: "electronics", originalPrice: 37999, dealPrice: 29999, discount: "21%", rating: 4.4, reviews: 2301, imageColor: "#212121", stock: "Medium", featured: false },
+            
+            // Fashion
+            { id: 9, title: "Levi's Men's Regular Fit Jeans - Dark Blue", category: "fashion", originalPrice: 3999, dealPrice: 1999, discount: "50%", rating: 4.2, reviews: 894, imageColor: "#1565C0", stock: "High", featured: false },
+            { id: 10, title: "Nike Revolution 7 Running Shoes For Men", category: "fashion", originalPrice: 3599, dealPrice: 2399, discount: "33%", rating: 4.6, reviews: 2103, imageColor: "#E53935", stock: "Medium", featured: false },
+            
+            // Home & Kitchen
+            { id: 11, title: "Philips Air Fryer HD9252/90 with Rapid Air Technology", category: "home", originalPrice: 9999, dealPrice: 6499, discount: "35%", rating: 4.4, reviews: 1204, imageColor: "#FF9800", stock: "High", featured: false },
+            { id: 12, title: "AmazonBasics 5 Piece Non-Stick Cookware Set", category: "home", originalPrice: 3999, dealPrice: 2499, discount: "38%", rating: 4.1, reviews: 784, imageColor: "#795548", stock: "Medium", featured: false },
+            
+            // Beauty
+            { id: 13, title: "Mamaearth Vitamin C Daily Glow Face Serum with Vitamin C", category: "beauty", originalPrice: 699, dealPrice: 399, discount: "43%", rating: 4.3, reviews: 4501, imageColor: "#FFC107", stock: "High", featured: false },
+            
+            // More products for infinite scroll
+            { id: 14, title: "Fire-Boltt Phoenix Smart Watch with Bluetooth Calling", category: "electronics", originalPrice: 2999, dealPrice: 1699, discount: "43%", rating: 4.0, reviews: 1204, imageColor: "#E91E63", stock: "High", featured: false },
+            { id: 15, title: "realme narzo 60 5G (8GB/128GB) - Cosmic Black", category: "electronics", originalPrice: 19999, dealPrice: 16999, discount: "15%", rating: 4.3, reviews: 894, imageColor: "#000000", stock: "Medium", featured: false },
+            { id: 16, title: "Fastrack Reflex Play+ Smart Watch with 1.69\" Display", category: "electronics", originalPrice: 3499, dealPrice: 1999, discount: "43%", rating: 4.1, reviews: 567, imageColor: "#00BCD4", stock: "High", featured: false },
+            { id: 17, title: "Peter England Men's Formal Shirt - Slim Fit", category: "fashion", originalPrice: 1799, dealPrice: 899, discount: "50%", rating: 4.2, reviews: 2301, imageColor: "#FFFFFF", stock: "High", featured: false },
+            { id: 18, title: "Sony WH-CH520 Wireless Bluetooth Headphones", category: "electronics", originalPrice: 5990, dealPrice: 3990, discount: "33%", rating: 4.5, reviews: 1204, imageColor: "#9E9E9E", stock: "Low", featured: false },
+            { id: 19, title: "Bajaj 20 L Vertical Water Heater (Storage) - White", category: "home", originalPrice: 8999, dealPrice: 6499, discount: "28%", rating: 4.3, reviews: 784, imageColor: "#FFFFFF", stock: "Medium", featured: false },
+            { id: 20, title: "Lakmé Absolute 3D Lip Color with Argan Oil - Crimson Bloom", category: "beauty", originalPrice: 899, dealPrice: 449, discount: "50%", rating: 4.4, reviews: 2103, imageColor: "#F44336", stock: "High", featured: false }
+        ];
+
+        // ===============================
+        // 2. WEBSITE INITIALIZATION
+        // ===============================
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize counters with animation
+            animateCounters();
+            
+            // Load initial products
+            loadFeaturedProducts();
+            loadAllProducts();
+            
+            // Setup event listeners
+            setupEventListeners();
+            
+            // Start auto-update features
+            startPriceUpdates();
+            startUserCountSimulation();
+            
+            // Show initial notification
+            setTimeout(() => {
+                document.getElementById('notificationBanner').style.display = 'block';
+            }, 1000);
+            
+            // Initialize ads (if needed)
+            initializeAdContainers();
+        });
+
+        // ===============================
+        // 3. CORE FUNCTIONS
+        // ===============================
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            counters.forEach(counter => {
+                const target = parseInt(counter.textContent.replace(/[^0-9]/g, ''));
+                const suffix = counter.textContent.replace(/[0-9]/g, '');
+                let count = 0;
+                const increment = target / 50;
+                
+                const updateCounter = () => {
+                    if (count < target) {
+                        count += increment;
+                        counter.textContent = Math.floor(count).toLocaleString() + suffix;
+                        setTimeout(updateCounter, 30);
+                    } else {
+                        counter.textContent = target.toLocaleString() + suffix;
+                    }
+                };
+                updateCounter();
+            });
+        }
+
+        function loadFeaturedProducts() {
+            const container = document.getElementById('featuredProducts');
+            const featured = products.filter(p => p.featured);
+            
+            featured.forEach(product => {
+                container.appendChild(createProductCard(product));
+            });
+        }
+
+        function loadAllProducts() {
+            const container = document.getElementById('allProducts');
+            const nonFeatured = products.filter(p => !p.featured);
+            
+            nonFeatured.slice(0, 8).forEach(product => {
+                container.appendChild(createProductCard(product));
+            });
+        }
+
+        function createProductCard(product) {
+            const card = document.createElement('div');
+            card.className = 'product-card';
+            card.dataset.category = product.category;
+            card.dataset.id = product.id;
+            
+            const hours = Math.floor(Math.random() * 12) + 1;
+            const minutes = Math.floor(Math.random() * 60);
+            
+            card.innerHTML = `
+                <div class="deal-badge">🔥 ${product.discount} OFF</div>
+                <div class="product-image" style="background: linear-gradient(135deg, ${product.imageColor}20, ${product.imageColor}40)">
+                    <div class="product-category-tag">${product.category.toUpperCase()}</div>
+                    <div style="color: ${product.imageColor}; font-weight: 700; font-size: 18px;">DEAL</div>
+                </div>
+                <div class="product-content">
+                    <h3 class="product-title">${product.title}</h3>
+                    
+                    <div class="price-section">
+                        <span class="original-price">₹${product.originalPrice.toLocaleString()}</span>
+                        <span class="deal-price" id="price-${product.id}">₹${product.dealPrice.toLocaleString()}</span>
+                        <span class="discount-badge">Save ${product.discount}</span>
+                    </div>
+                    
+                    <div class="price-update-info">
+                        <span class="update-dot"></span>
+                        <span>Price updated recently</span>
+                        <span style="margin-left: auto; font-weight: 600; color: ${product.stock === 'Low' ? '#ff3e6c' : product.stock === 'Medium' ? '#ff9800' : '#10b981'}">
+                            ${product.stock} Stock
+                        </span>
+                    </div>
+                    
+                    <div class="countdown-timer">
+                        <span class="timer-icon">⏰</span>
+                        <span>Deal ends in ${hours}h ${minutes}m</span>
+                    </div>
+                    
+                    <button class="view-deal-btn" onclick="viewDeal(${product.id})">
+                        View Deal on Store
+                        <span class="btn-icon">→</span>
+                    </button>
+                </div>
+            `;
+            
+            return card;
+        }
+
+        // ===============================
+        // 4. USER INTERACTION
+        // ===============================
+        function setupEventListeners() {
+            // Search functionality
+            document.getElementById('searchInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') searchDeals();
+            });
+            
+            // Category filtering
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    filterByCategory(this.dataset.category);
+                });
+            });
+            
+            // Infinite scroll
+            let isLoading = false;
+            window.addEventListener('scroll', () => {
+                const { scrollTop, scrollHeight, clientHeight } = document.documentElement;
+                
+                if (scrollTop + clientHeight >= scrollHeight - 500 && !isLoading) {
+                    loadMoreProducts();
+                }
+            });
+        }
+
+        function searchDeals() {
+            const query = document.getElementById('searchInput').value.toLowerCase().trim();
+            if (!query) return;
+            
+            const results = products.filter(p => 
+                p.title.toLowerCase().includes(query) || 
+                p.category.toLowerCase().includes(query)
+            );
+            
+            showSearchResults(results, query);
+        }
+
+        function filterByCategory(category) {
+            const container = document.getElementById('allProducts');
+            container.innerHTML = '';
+            
+            let filteredProducts;
+            if (category === 'all') {
+                filteredProducts = products.filter(p => !p.featured);
+            } else {
+                filteredProducts = products.filter(p => !p.featured && p.category === category);
+            }
+            
+            filteredProducts.slice(0, 8).forEach(product => {
+                container.appendChild(createProductCard(product));
+            });
+            
+            // Show message if no results
+            if (filteredProducts.length === 0) {
+                container.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 40px; color: var(--gray)">No deals found in this category. Check back soon!</div>';
+            }
+        }
+
+        let loadedProducts = 8;
+        function loadMoreProducts() {
+            const spinner = document.getElementById('loadingSpinner');
+            const container = document.getElementById('allProducts');
+            const endResults = document.getElementById('endResults');
+            
+            spinner.style.display = 'block';
+            isLoading = true;
+            
+            setTimeout(() => {
+                const nonFeatured = products.filter(p => !p.featured);
+                const nextProducts = nonFeatured.slice(loadedProducts, loadedProducts + 4);
+                
+                if (nextProducts.length > 0) {
+                    nextProducts.forEach(product => {
+                        container.appendChild(createProductCard(product));
+                    });
+                    loadedProducts += 4;
+                } else {
+                    endResults.style.display = 'block';
+                }
+                
+                spinner.style.display = 'none';
+                isLoading = false;
+            }, 1000);
+        }
+
+        // ===============================
+        // 5. ENGAGEMENT FEATURES
+        // ===============================
+        function startPriceUpdates() {
+            // Update prices every 30-60 seconds
+            setInterval(() => {
+                const updateTypes = [
+                    "🚀 Flash Sale Just Started!",
+                    "📉 Price Dropped on Popular Items",
+                    "🎁 New Deal Added to Collection",
+                    "🔥 Limited Stock Alert - Prices Going Up"
+                ];
+                
+                const randomUpdate = updateTypes[Math.floor(Math.random() * updateTypes.length)];
+                showPriceUpdate(randomUpdate);
+                
+                // Actually update some prices
+                updateRandomPrices();
+                
+            }, 30000 + Math.random() * 30000); // 30-60 seconds
+        }
+
+        function updateRandomPrices() {
+            const productsToUpdate = Math.floor(Math.random() * 3) + 1;
+            
+            for (let i = 0; i < productsToUpdate; i++) {
+                const randomIndex = Math.floor(Math.random() * products.length);
+                const product = products[randomIndex];
+                
+                // 70% chance price drops, 30% chance price increases
+                const changePercent = Math.random() > 0.3 ? 
+                    -(Math.random() * 5 + 1) : // -1% to -6%
+                    (Math.random() * 3 + 1);   // +1% to +4%
+                
+                const newPrice = Math.round(product.dealPrice * (1 + changePercent/100));
+                product.dealPrice = newPrice;
+                
+                // Update displayed price
+                const priceElement = document.getElementById(`price-${product.id}`);
+                if (priceElement) {
+                    priceElement.textContent = `₹${newPrice.toLocaleString()}`;
+                    priceElement.style.color = changePercent < 0 ? '#ff3e6c' : '#ff9800';
+                    
+                    setTimeout(() => {
+                        priceElement.style.color = '';
+                    }, 1000);
+                }
+                
+                // Update stats counter
+                if (changePercent < 0) {
+                    const counter = document.getElementById('priceDrops');
+                    const current = parseInt(counter.textContent);
+                    counter.textContent = (current + 1).toString();
+                }
+            }
+        }
+
+        function showPriceUpdate(message) {
+            const notice = document.getElementById('priceUpdateNotice');
+            const messageEl = document.getElementById('updateMessage');
+            
+            messageEl.textContent = message;
+            notice.style.display = 'block';
+            
+            setTimeout(() => {
+                notice.style.display = 'none';
+            }, 5000);
+        }
+
+        function startUserCountSimulation() {
+            setInterval(() => {
+                const counter = document.getElementById('usersOnline');
+                const current = parseInt(counter.textContent.replace('K', ''));
+                const change = Math.random() > 0.5 ? 0.1 : -0.1;
+                const newValue = Math.max(2.5, Math.min(5.0, current + change));
+                counter.textContent = newValue.toFixed(1) + 'K';
+            }, 10000);
+        }
+
+        // ===============================
+        // 6. AD INTEGRATION
+        // ===============================
+        function initializeAdContainers() {
+            // Create multiple containers for native ads
+            for (let i = 2; i <= 3; i++) {
+                const containerId = `container-3f7ed97c08af7cae104d06473239e93f-${i}`;
+                if (!document.getElementById(containerId)) {
+                    const container = document.createElement('div');
+                    container.id = containerId;
+                    document.querySelectorAll('.native-ad-container')[i-1].appendChild(container);
+                }
+            }
+        }
+
+        // ===============================
+        // 7. UTILITY FUNCTIONS
+        // ===============================
+        function viewDeal(productId) {
+            // In production, this would redirect to actual product page
+            const product = products.find(p => p.id === productId);
+            if (product) {
+                alert(`Redirecting to ${product.title} on trusted store...\n\nPrice: ₹${product.dealPrice.toLocaleString()}\nDiscount: ${product.discount} OFF\n\nNote: This is a demo. Real site would open store page.`);
+                
+                // Simulate tracking
+                const dealsCount = document.getElementById('dealsCount');
+                const current = parseInt(dealsCount.textContent.replace(/,/g, ''));
+                dealsCount.textContent = (current + 1).toLocaleString();
+            }
+        }
+
+        function closeNotification() {
+            document.getElementById('notificationBanner').style.display = 'none';
+        }
+
+        function showSearchResults(results, query) {
+            const container = document.getElementById('allProducts');
+            container.innerHTML = '';
+            
+            if (results.length > 0) {
+                results.forEach(product => {
+                    container.appendChild(createProductCard(product));
+                });
+                
+                // Add search header
+                const header = document.createElement('h3');
+                header.style.gridColumn = '1/-1';
+                header.style.fontSize = '1.5rem';
+                header.style.marginBottom = '20px';
+                header.innerHTML = `Search Results for "<span style="color: var(--primary)">${query}</span>" (${results.length} deals found)`;
+                container.insertBefore(header, container.firstChild);
+            } else {
+                container.innerHTML = `
+                    <div style="grid-column: 1/-1; text-align: center; padding: 60px 20px;">
+                        <div style="font-size: 3rem; margin-bottom: 20px;">🔍</div>
+                        <h3 style="color: var(--gray); margin-bottom: 10px;">No deals found for "${query}"</h3>
+                        <p style="color: var(--gray);">Try different keywords or browse our categories</p>
+                        <button onclick="window.location.reload()" style="margin-top: 20px; padding: 12px 30px; background: var(--primary); color: white; border: none; border-radius: 25px; font-weight: 600; cursor: pointer;">
+                            View All Deals
+                        </button>
+                    </div>
+                `;
+            }
+            
+            // Scroll to results
+            container.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // ===============================
+        // 8. EXPORT FUNCTIONS FOR GLOBAL ACCESS
+        // ===============================
+        window.searchDeals = searchDeals;
+        window.viewDeal = viewDeal;
+        window.closeNotification = closeNotification;
+    </script>
+</body>
+</html>
